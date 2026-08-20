@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Board</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✅</text></svg>" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Task Board</h1>
+        <p class="app__subtitle">A tiny full-stack starter — Express API + vanilla frontend.</p>
+      </header>
+
+      <form id="new-task" class="composer" autocomplete="off">
+        <input
+          id="new-task-input"
+          class="composer__input"
+          type="text"
+          name="title"
+          placeholder="What needs doing?"
+          aria-label="New task title"
+          required
+        />
+        <button class="composer__button" type="submit">Add</button>
+      </form>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+
+      <ul id="task-list" class="tasks" aria-label="Tasks"></ul>
+
+      <footer class="app__footer">
+        <span id="count">0 tasks</span>
+      </footer>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
